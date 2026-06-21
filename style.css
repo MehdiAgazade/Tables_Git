@@ -1,0 +1,12 @@
+table {
+    width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border: 1px solid black;
+    table-layout: fixed;
+}
+table tr th,
+table tr td {
+    padding: 8px;
+    border: 1px solid black;
+}
